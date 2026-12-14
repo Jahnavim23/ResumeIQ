@@ -1,5 +1,8 @@
 # ResumeIQ – Intelligent Resume Analysis & Job Compatibility System
 
+**Live Demo:** https://resumeiq-jahnavi.streamlit.app  
+**GitHub Repository:** https://github.com/Jahnavim23/ResumeIQ
+
 **ResumeIQ** is an original, privacy-first ATS compatibility and skill-gap analysis platform built with **Python**, **FastAPI**, **Streamlit**, and **Scikit-learn**. It parses PDF and DOCX resumes strictly in memory, extracts normalized technical skills, evaluates structural ATS quality, and computes an explainable job compatibility score using **TF-IDF vectorization and cosine similarity** — with zero paid AI APIs, zero external database dependencies, and zero persistent storage of user resumes.
 
 ---
@@ -137,6 +140,6 @@ pytest -v
    - **Repository**: `Jahnavim23/ResumeIQ`
    - **Branch**: `main`
    - **Main file path**: `app.py`
-   - **App URL (optional)**: `resumeiq` (gives `https://resumeiq.streamlit.app`)
+   - **App URL**: `resumeiq-jahnavi` (`https://resumeiq-jahnavi.streamlit.app`)
    - **Python version (Advanced settings)**: `3.12`
 4. Click **Deploy**.
