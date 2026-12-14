@@ -1,10 +1,14 @@
 """Smoke test for the Streamlit dashboard using Streamlit's AppTest runner."""
 
+from pathlib import Path
+
 from streamlit.testing.v1 import AppTest
+
+APP_PATH = Path(__file__).resolve().parents[1] / "app.py"
 
 
 def test_streamlit_dashboard_renders_and_analyzes_synthetic_preset() -> None:
-    at = AppTest.from_file("app.py")
+    at = AppTest.from_file(str(APP_PATH))
     at.run(timeout=15)
     assert not at.exception
 
